@@ -14,7 +14,7 @@ from datos import cargar
 # Para ver los nombres de las columnas, abre la app y, en Inicio,
 # haz clic en "Ver una fila de la base de datos".
 
-ARCHIVO = "vuelos_el_paso.csv"
+ARCHIVO = "precios_juarez.csv"
 
 filas = cargar(ARCHIVO)
 
